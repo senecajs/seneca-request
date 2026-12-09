@@ -22,10 +22,6 @@ $ npm install seneca@^4 @seneca/request
 Requires Node.js 24 or later and Seneca 4. Seneca 3 users stay on
 `@seneca/request@0.4`.
 
-
-
-<!--START:options-->
-
 ## Quick Example
 
 ```js
@@ -51,10 +47,15 @@ If you're using this module and need help, you can:
 
 ## API
 
-### Options
+<!--START:options-->
+
+
+## Options
 
 * `debug` : boolean <i><small>false</small></i>
 
+
+<!--END:options-->
 
 Set plugin options when loading with:
 ```js
@@ -69,13 +70,10 @@ seneca.use('request', { name: value, ... })
 <small>Note: <code>foo.bar</code> in the list above means 
 <code>{ foo: { bar: ... } }</code></small> 
 
-
-
-<!--END:options-->
-
 <!--START:action-list-->
 
-### Action Patterns
+
+## Action Patterns
 
 * [sys:request,request:send](#-sysrequestrequestsend-)
 * [sys:request,request:spread](#-sysrequestrequestspread-)
@@ -86,7 +84,8 @@ seneca.use('request', { name: value, ... })
 
 <!--START:action-desc-->
 
-### Action Descriptions
+
+## Action Descriptions
 
 ### &laquo; `sys:request,request:send` &raquo;
 

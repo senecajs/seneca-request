@@ -1,6 +1,8 @@
 declare const docs: {
-    request_send: {
-        desc: string;
+    messages: {
+        request_send: {
+            desc: string;
+        };
     };
 };
 export default docs;
