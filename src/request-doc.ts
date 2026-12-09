@@ -3,8 +3,10 @@
 
 const docs = {
 
-  request_send: {
-    desc: 'Send a web request.',
+  messages: {
+    request_send: {
+      desc: 'Send a web request.',
+    },
   },
 
 }
